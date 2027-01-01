@@ -37,3 +37,6 @@ We may update these Terms from time to time. Continued use of the app after chan
 ## 9. Contact
 If you have any questions about these Terms, contact:
 **<anticgamer95@gmail.com>**
+
+---
+© 2027 <Normal Dream>. All rights reserved.
