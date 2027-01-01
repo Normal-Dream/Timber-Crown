@@ -5,7 +5,7 @@
 By downloading, installing, or playing **Timber Crown** (package: `com.timbercrown.game25d`), you agree to these Terms of Service. If you do not agree, please do not use the app.
 
 ## 1. License & Ownership
-Timber Crown and all of its content — including code, artwork, sprites, animations, audio, music, voice clips, text, and game design — are owned by **<Normal Dream>** and protected by applicable copyright and intellectual property laws. All rights are reserved.
+Timber Crown and all of its content including code, artwork, sprites, animations, audio, music, voice clips, text, and game design — are owned by **<Normal Dream>** and protected by applicable copyright and intellectual property laws. All rights are reserved.
 
 You are granted a limited, non-exclusive, non-transferable, revocable license to download and play Timber Crown for personal, non-commercial use. You may not copy, modify, reverse engineer, decompile, redistribute, or resell the app or any of its assets without written permission.
 
